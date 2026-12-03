@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "zh-a2-day25-s01",
+   "zh": "我可以进来吗？",
+   "pinyin": "Wǒ kěyǐ jìnlái ma?",
+   "ar": "ممكن أدخل؟",
+   "bytes": 15744
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "zh-a2-day25-s02",
+   "zh": "可以，请坐。",
+   "pinyin": "Kěyǐ, qǐng zuò.",
+   "ar": "أيوه اتفضل اقعد",
+   "bytes": 11904
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "zh-a2-day25-s03",
+   "zh": "能帮我一个忙吗？",
+   "pinyin": "Néng bāng wǒ yì ge máng ma?",
+   "ar": "تقدر تساعدني؟",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "zh-a2-day25-s04",
+   "zh": "请把窗户打开。",
+   "pinyin": "Qǐng bǎ chuānghù dǎkāi.",
+   "ar": "من فضلك افتح الشباك",
+   "bytes": 13248
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "zh-a2-day25-s05",
+   "zh": "这里不能抽烟。",
+   "pinyin": "Zhèlǐ bùnéng chōuyān.",
+   "ar": "ممنوع التدخين هنا",
+   "bytes": 14592
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "zh-a2-day25-s06",
+   "zh": "你能借我一支笔吗？",
+   "pinyin": "Nǐ néng jiè wǒ yì zhī bǐ ma?",
+   "ar": "تقدر تسلفني قلم؟",
+   "bytes": 17472
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "zh-a2-day25-s07",
+   "zh": "不好意思，我用一下你的手机。",
+   "pinyin": "Bù hǎoyìsi, wǒ yòng yíxià nǐ de shǒujī.",
+   "ar": "بعد إذنك، هستخدم موبايلك",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "zh-a2-day25-s08",
+   "zh": "当然可以。",
+   "pinyin": "Dāngrán kěyǐ.",
+   "ar": "طبعاً ممكن",
+   "bytes": 9024
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "zh-a2-day25-s09",
+   "zh": "对不起，现在不行。",
+   "pinyin": "Duìbuqǐ, xiànzài bùxíng.",
+   "ar": "آسف، مش ممكن دلوقتي",
+   "bytes": 14784
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "zh-a2-day25-s10",
+   "zh": "太感谢你了！",
+   "pinyin": "Tài gǎnxiè nǐ le!",
+   "ar": "شكراً أوي ليك!",
+   "bytes": 13248
+  }
+ ]
+}

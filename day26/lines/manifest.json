@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "zh-a2-day26-s01",
+   "zh": "我今天很高兴。",
+   "pinyin": "Wǒ jīntiān hěn gāoxìng.",
+   "ar": "أنا مبسوط النهارده",
+   "bytes": 14784
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "zh-a2-day26-s02",
+   "zh": "她看起来有点儿难过。",
+   "pinyin": "Tā kàn qǐlái yǒudiǎnr nánguò.",
+   "ar": "شكلها زعلانة شوية",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "zh-a2-day26-s03",
+   "zh": "我有点儿紧张。",
+   "pinyin": "Wǒ yǒudiǎnr jǐnzhāng.",
+   "ar": "أنا متوتر شوية",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "zh-a2-day26-s04",
+   "zh": "听到这个消息我很吃惊。",
+   "pinyin": "Tīngdào zhège xiāoxī wǒ hěn chījīng.",
+   "ar": "اتفاجئت لما سمعت الخبر",
+   "bytes": 22272
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "zh-a2-day26-s05",
+   "zh": "我担心考试。",
+   "pinyin": "Wǒ dānxīn kǎoshì.",
+   "ar": "قلقان من الامتحان",
+   "bytes": 13632
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "zh-a2-day26-s06",
+   "zh": "你怎么生气了？",
+   "pinyin": "Nǐ zěnme shēngqì le?",
+   "ar": "إنت زعلان ليه؟",
+   "bytes": 13248
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "zh-a2-day26-s07",
+   "zh": "我对结果很满意。",
+   "pinyin": "Wǒ duì jiéguǒ hěn mǎnyì.",
+   "ar": "أنا راضي عن النتيجة",
+   "bytes": 15552
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "zh-a2-day26-s08",
+   "zh": "我想家了。",
+   "pinyin": "Wǒ xiǎngjiā le.",
+   "ar": "وحشني البيت",
+   "bytes": 11712
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "zh-a2-day26-s09",
+   "zh": "我很感动。",
+   "pinyin": "Wǒ hěn gǎndòng.",
+   "ar": "أنا متأثر",
+   "bytes": 12288
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "zh-a2-day26-s10",
+   "zh": "现在我觉得好多了。",
+   "pinyin": "Xiànzài wǒ juéde hǎoduō le.",
+   "ar": "دلوقتي حاسس إني أحسن بكتير",
+   "bytes": 16128
+  }
+ ]
+}
