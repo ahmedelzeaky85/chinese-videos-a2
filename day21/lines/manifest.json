@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "zh-a2-day21-s01",
+   "zh": "这个周末你有空吗？",
+   "pinyin": "Zhège zhōumò nǐ yǒukòng ma?",
+   "ar": "فاضي الويك إند ده؟",
+   "bytes": 15744
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "zh-a2-day21-s02",
+   "zh": "我想请你来我家吃饭。",
+   "pinyin": "Wǒ xiǎng qǐng nǐ lái wǒ jiā chīfàn.",
+   "ar": "عايز أعزمك على الغدا في بيتي",
+   "bytes": 17088
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "zh-a2-day21-s03",
+   "zh": "谢谢你的邀请！",
+   "pinyin": "Xièxie nǐ de yāoqǐng!",
+   "ar": "شكراً على الدعوة!",
+   "bytes": 12864
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "zh-a2-day21-s04",
+   "zh": "我很想去，可是我有事。",
+   "pinyin": "Wǒ hěn xiǎng qù, kěshì wǒ yǒushì.",
+   "ar": "نفسي أجي، بس عندي مشغولية",
+   "bytes": 22848
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "zh-a2-day21-s05",
+   "zh": "你几点方便？",
+   "pinyin": "Nǐ jǐdiǎn fāngbiàn?",
+   "ar": "الساعة كام تناسبك؟",
+   "bytes": 12864
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "zh-a2-day21-s06",
+   "zh": "晚上七点怎么样？",
+   "pinyin": "Wǎnshàng qīdiǎn zěnmeyàng?",
+   "ar": "الساعة سبعة بالليل مناسبة؟",
+   "bytes": 14784
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "zh-a2-day21-s07",
+   "zh": "我可以带朋友来吗？",
+   "pinyin": "Wǒ kěyǐ dài péngyǒu lái ma?",
+   "ar": "ممكن أجيب صاحبي؟",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "zh-a2-day21-s08",
+   "zh": "欢迎你们来！",
+   "pinyin": "Huānyíng nǐmen lái!",
+   "ar": "أهلاً بيكم!",
+   "bytes": 12288
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "zh-a2-day21-s09",
+   "zh": "我们在门口见吧。",
+   "pinyin": "Wǒmen zài ménkǒu jiàn ba.",
+   "ar": "نتقابل عند الباب",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "zh-a2-day21-s10",
+   "zh": "明天见！",
+   "pinyin": "Míngtiān jiàn!",
+   "ar": "نشوفك بكرة!",
+   "bytes": 9984
+  }
+ ]
+}

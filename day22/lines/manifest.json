@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "zh-a2-day22-s01",
+   "zh": "你去过中国吗？",
+   "pinyin": "Nǐ qùguò Zhōngguó ma?",
+   "ar": "رحت الصين قبل كده؟",
+   "bytes": 17472
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "zh-a2-day22-s02",
+   "zh": "我没去过，但是很想去。",
+   "pinyin": "Wǒ méi qùguò, dànshì hěn xiǎng qù.",
+   "ar": "ما رحتش، بس نفسي أروح",
+   "bytes": 19392
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "zh-a2-day22-s03",
+   "zh": "我吃过中国菜。",
+   "pinyin": "Wǒ chī guò Zhōngguó cài.",
+   "ar": "أنا أكلت أكل صيني",
+   "bytes": 16128
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "zh-a2-day22-s04",
+   "zh": "你学过英语吗？",
+   "pinyin": "Nǐ xuéguò Yīngyǔ ma?",
+   "ar": "اتعلمت إنجليزي قبل كده؟",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "zh-a2-day22-s05",
+   "zh": "我学过三年。",
+   "pinyin": "Wǒ xuéguò sānnián.",
+   "ar": "اتعلمتها تلات سنين",
+   "bytes": 12672
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "zh-a2-day22-s06",
+   "zh": "我见过他一次。",
+   "pinyin": "Wǒ jiàn guò tā yí cì.",
+   "ar": "شفته مرة واحدة",
+   "bytes": 13824
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "zh-a2-day22-s07",
+   "zh": "这本书我看过两遍。",
+   "pinyin": "Zhè běnshū wǒ kànguò liǎngbiàn.",
+   "ar": "قريت الكتاب ده مرتين",
+   "bytes": 16128
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "zh-a2-day22-s08",
+   "zh": "我从来没坐过飞机。",
+   "pinyin": "Wǒ cónglái méi zuò guò fēijī.",
+   "ar": "عمري ما ركبت طيارة",
+   "bytes": 15168
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "zh-a2-day22-s09",
+   "zh": "你试过这个吗？",
+   "pinyin": "Nǐ shìguò zhège ma?",
+   "ar": "جربت ده قبل كده؟",
+   "bytes": 13248
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "zh-a2-day22-s10",
+   "zh": "这是我第一次来这里。",
+   "pinyin": "Zhè shì wǒ dì-yī cì lái zhèlǐ.",
+   "ar": "دي أول مرة أجي هنا",
+   "bytes": 19008
+  }
+ ]
+}
