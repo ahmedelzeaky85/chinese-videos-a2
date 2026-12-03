@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "zh-a2-day04-s01",
+   "zh": "今天天气怎么样？",
+   "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+   "ar": "الجو عامل إزاي النهارده؟",
+   "bytes": 12672
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "zh-a2-day04-s02",
+   "zh": "今天很热，有三十五度。",
+   "pinyin": "Jīntiān hěn rè, yǒu sānshíwǔ dù.",
+   "ar": "النهارده حر أوي، خمسة وتلاتين درجة",
+   "bytes": 22848
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "zh-a2-day04-s03",
+   "zh": "明天会下雨。",
+   "pinyin": "Míngtiān huì xiàyǔ.",
+   "ar": "بكرة هتمطر",
+   "bytes": 15744
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "zh-a2-day04-s04",
+   "zh": "外面刮风了。",
+   "pinyin": "Wàimiàn guāfēng le.",
+   "ar": "في رياح بره",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "zh-a2-day04-s05",
+   "zh": "冬天这里不太冷。",
+   "pinyin": "Dōngtiān zhèlǐ bú tài lěng.",
+   "ar": "الشتا هنا مش برد قوي",
+   "bytes": 16704
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "zh-a2-day04-s06",
+   "zh": "我喜欢春天和秋天。",
+   "pinyin": "Wǒ xǐhuān chūntiān hé qiūtiān.",
+   "ar": "بحب الربيع والخريف",
+   "bytes": 21312
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "zh-a2-day04-s07",
+   "zh": "出门要带伞。",
+   "pinyin": "Chūmén yào dài sǎn.",
+   "ar": "لازم تاخد شمسية لما تخرج",
+   "bytes": 14592
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "zh-a2-day04-s08",
+   "zh": "天气预报说下午会晴。",
+   "pinyin": "Tiānqì yùbào shuō xiàwǔ huì qíng.",
+   "ar": "النشرة بتقول إن الجو هيصحى بعد الضهر",
+   "bytes": 22848
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "zh-a2-day04-s09",
+   "zh": "今天比昨天凉快。",
+   "pinyin": "Jīntiān bǐ zuótiān liángkuài.",
+   "ar": "النهارده ألطف من إمبارح",
+   "bytes": 19968
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "zh-a2-day04-s10",
+   "zh": "下雪的时候很漂亮。",
+   "pinyin": "Xiàxuě de shíhòu hěn piàoliàng.",
+   "ar": "لما بتتلج بتبقى حلوة",
+   "bytes": 17088
+  }
+ ]
+}
