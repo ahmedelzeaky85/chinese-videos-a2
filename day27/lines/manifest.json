@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "zh-a2-day27-s01",
+   "zh": "我在准备明天的旅行。",
+   "pinyin": "Wǒ zài zhǔnbèi míngtiān de lǚxíng.",
+   "ar": "بجهز لسفري بكرة",
+   "bytes": 19008
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "zh-a2-day27-s02",
+   "zh": "我已经买好机票了。",
+   "pinyin": "Wǒ yǐjīng mǎihǎo jīpiào le.",
+   "ar": "اشتريت تذكرة الطيارة",
+   "bytes": 13632
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "zh-a2-day27-s03",
+   "zh": "护照你带了吗？",
+   "pinyin": "Hùzhào nǐ dài le ma?",
+   "ar": "جبت الباسبور؟",
+   "bytes": 11904
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "zh-a2-day27-s04",
+   "zh": "行李不能超过二十公斤。",
+   "pinyin": "Xínglǐ bùnéng chāoguò èrshí gōngjīn.",
+   "ar": "الشنطة ما تزيدش عن عشرين كيلو",
+   "bytes": 21504
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "zh-a2-day27-s05",
+   "zh": "我还没订酒店。",
+   "pinyin": "Wǒ hái méi dìng jiǔdiàn.",
+   "ar": "لسه ما حجزتش فندق",
+   "bytes": 13632
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "zh-a2-day27-s06",
+   "zh": "我们得早点儿去机场。",
+   "pinyin": "Wǒmen děi zǎodiǎnr qù jīchǎng.",
+   "ar": "لازم نروح المطار بدري",
+   "bytes": 16512
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "zh-a2-day27-s07",
+   "zh": "别忘了带充电器。",
+   "pinyin": "Biéwàng le dài chōngdiànqì.",
+   "ar": "ما تنساش الشاحن",
+   "bytes": 16128
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "zh-a2-day27-s08",
+   "zh": "飞机几点起飞？",
+   "pinyin": "Fēijī jǐdiǎn qǐfēi?",
+   "ar": "الطيارة بتقوم الساعة كام؟",
+   "bytes": 16128
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "zh-a2-day27-s09",
+   "zh": "我要换一点儿钱。",
+   "pinyin": "Wǒ yào huàn yìdiǎnr qián.",
+   "ar": "عايز أصرف شوية فلوس",
+   "bytes": 16512
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "zh-a2-day27-s10",
+   "zh": "祝你旅途愉快！",
+   "pinyin": "Zhù nǐ lǚtú yúkuài!",
+   "ar": "رحلة سعيدة!",
+   "bytes": 16512
+  }
+ ]
+}
