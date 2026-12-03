@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "zh-a2-day17-s01",
+   "zh": "今天我们做炒饭。",
+   "pinyin": "Jīntiān wǒmen zuò chǎofàn.",
+   "ar": "النهارده هنعمل رز مقلي",
+   "bytes": 13248
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "zh-a2-day17-s02",
+   "zh": "先把米饭准备好。",
+   "pinyin": "Xiān bǎ mǐfàn zhǔnbèi hǎo.",
+   "ar": "الأول جهز الرز",
+   "bytes": 14784
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "zh-a2-day17-s03",
+   "zh": "然后切一点儿蔬菜。",
+   "pinyin": "Ránhòu qiè yìdiǎnr shūcài.",
+   "ar": "وبعدين قطع شوية خضار",
+   "bytes": 16128
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "zh-a2-day17-s04",
+   "zh": "锅里放一点儿油。",
+   "pinyin": "Guōlǐ fàng yìdiǎnr yóu.",
+   "ar": "حط شوية زيت في الطاسة",
+   "bytes": 15744
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "zh-a2-day17-s05",
+   "zh": "先炒鸡蛋，再放蔬菜。",
+   "pinyin": "Xiān chǎojīdàn, zài fàng shūcài.",
+   "ar": "قلي البيض الأول وبعدين حط الخضار",
+   "bytes": 17472
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "zh-a2-day17-s06",
+   "zh": "最后放米饭和盐。",
+   "pinyin": "Zuìhòu fàng mǐfàn hé yán.",
+   "ar": "في الآخر حط الرز والملح",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "zh-a2-day17-s07",
+   "zh": "炒五分钟就可以了。",
+   "pinyin": "Chǎo wǔfēnzhōng jiù kěyǐ le.",
+   "ar": "قلب خمس دقايق وخلاص",
+   "bytes": 16128
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "zh-a2-day17-s08",
+   "zh": "你喜欢辣的吗？",
+   "pinyin": "Nǐ xǐhuān là de ma?",
+   "ar": "بتحب الحار؟",
+   "bytes": 14208
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "zh-a2-day17-s09",
+   "zh": "可以再放一点儿糖。",
+   "pinyin": "Kěyǐ zài fàng yìdiǎnr táng.",
+   "ar": "ممكن تحط شوية سكر كمان",
+   "bytes": 15552
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "zh-a2-day17-s10",
+   "zh": "趁热吃吧！",
+   "pinyin": "Chènrè chī ba!",
+   "ar": "كل وهو سخن!",
+   "bytes": 9984
+  }
+ ]
+}

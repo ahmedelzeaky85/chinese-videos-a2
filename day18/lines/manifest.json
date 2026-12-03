@@ -1,0 +1,206 @@
+{
+ "level": "a2",
+ "day": 18,
+ "count": 22,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "zh-a2-day18-s01",
+   "zh": "你好，欧麦尔！你有什么爱好？",
+   "pinyin": "Nǐ hǎo, Ōumàiěr! Nǐ yǒu shénme àihào?",
+   "ar": "أهلاً عمر! إيه هواياتك؟",
+   "bytes": 23232
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "zh-a2-day18-s02",
+   "zh": "我喜欢踢足球，我每个星期游泳两次。",
+   "pinyin": "Wǒ xǐhuān tīzúqiú, wǒ měi ge xīngqī yóuyǒng liǎngcì.",
+   "ar": "بحب ألعب كورة، وبعوم مرتين في الأسبوع",
+   "bytes": 31488
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "zh-a2-day18-s03",
+   "zh": "我爱听音乐。你会弹吉他吗？",
+   "pinyin": "Wǒ ài tīng yīnyuè. Nǐ huì dàn jítā ma?",
+   "ar": "بحب أسمع موسيقى. بتعرف تعزف جيتار؟",
+   "bytes": 24384
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "zh-a2-day18-s04",
+   "zh": "我不太会唱歌。你做什么工作？",
+   "pinyin": "Wǒ bú tài huì chànggē. Nǐ zuò shénme gōngzuò?",
+   "ar": "مش بعرف أغني قوي. بتشتغل إيه؟",
+   "bytes": 22848
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "zh-a2-day18-s05",
+   "zh": "我在一家公司工作。我是工程师。",
+   "pinyin": "Wǒ zài yì jiā gōngsī gōngzuò. Wǒ shì gōngchéngshī.",
+   "ar": "بشتغل في شركة. أنا مهندسة",
+   "bytes": 24384
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "zh-a2-day18-s06",
+   "zh": "你每天几点上班？",
+   "pinyin": "Nǐ měitiān jǐdiǎn shàngbān?",
+   "ar": "بتروحي الشغل الساعة كام؟",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "zh-a2-day18-s07",
+   "zh": "我每天八点上班，下午五点下班。",
+   "pinyin": "Wǒ měitiān bādiǎn shàngbān, xiàwǔ wǔdiǎn xiàbān.",
+   "ar": "بروح الساعة تمانية وبخلص خمسة",
+   "bytes": 34944
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "zh-a2-day18-s08",
+   "zh": "最近工作很忙吗？",
+   "pinyin": "Zuìjìn gōngzuò hěn máng ma?",
+   "ar": "الشغل زحمة الفترة دي؟",
+   "bytes": 13632
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "zh-a2-day18-s09",
+   "zh": "是的，今天我有一个重要的会议。",
+   "pinyin": "Shì de, jīntiān wǒ yǒu yì ge zhòngyào de huìyì.",
+   "ar": "أيوه، عندي النهارده اجتماع مهم",
+   "bytes": 27264
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "zh-a2-day18-s10",
+   "zh": "喂，你好！请问王先生在吗？",
+   "pinyin": "Wèi, nǐ hǎo! Qǐngwèn Wáng xiānsheng zài ma?",
+   "ar": "ألو، مرحباً! لو سمحت، الأستاذ وانج موجود؟",
+   "bytes": 23424
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "zh-a2-day18-s11",
+   "zh": "他现在不在。你可以留个口信吗？",
+   "pinyin": "Tā xiànzài bú zài. Nǐ kěyǐ liú ge kǒuxìn ma?",
+   "ar": "هو مش موجود دلوقتي. ممكن تسيب رسالة؟",
+   "bytes": 25728
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "zh-a2-day18-s12",
+   "zh": "请再说一遍。请说慢一点儿。",
+   "pinyin": "Qǐng zàishuō yí biàn. Qǐng shuō màn yìdiǎnr.",
+   "ar": "من فضلك قول تاني. من فضلك اتكلم أبطأ",
+   "bytes": 26688
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "zh-a2-day18-s13",
+   "zh": "我晚一点儿给你回电话。",
+   "pinyin": "Wǒ wǎn yìdiǎnr gěi nǐ huí diànhuà.",
+   "ar": "هرجعلك بعدين",
+   "bytes": 16704
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "zh-a2-day18-s14",
+   "zh": "今天我们做炒饭吧。",
+   "pinyin": "Jīntiān wǒmen zuò chǎofàn ba.",
+   "ar": "النهارده نعمل رز مقلي",
+   "bytes": 14208
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "zh-a2-day18-s15",
+   "zh": "好。先把米饭准备好，然后切一点儿蔬菜。",
+   "pinyin": "Hǎo. Xiān bǎ mǐfàn zhǔnbèi hǎo, ránhòu qiè yìdiǎnr shūcài.",
+   "ar": "تمام. جهز الرز الأول وبعدين قطع شوية خضار",
+   "bytes": 32064
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "zh-a2-day18-s16",
+   "zh": "锅里放一点儿油。",
+   "pinyin": "Guōlǐ fàng yìdiǎnr yóu.",
+   "ar": "حط شوية زيت في الطاسة",
+   "bytes": 17664
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "zh-a2-day18-s17",
+   "zh": "先炒鸡蛋，再放蔬菜。",
+   "pinyin": "Xiān chǎojīdàn, zài fàng shūcài.",
+   "ar": "قلي البيض الأول وبعدين حط الخضار",
+   "bytes": 21312
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "zh-a2-day18-s18",
+   "zh": "最后放米饭和盐。",
+   "pinyin": "Zuìhòu fàng mǐfàn hé yán.",
+   "ar": "في الآخر حط الرز والملح",
+   "bytes": 20352
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "zh-a2-day18-s19",
+   "zh": "炒五分钟就可以了。你喜欢辣的吗？",
+   "pinyin": "Chǎo wǔfēnzhōng jiù kěyǐ le. Nǐ xǐhuān là de ma?",
+   "ar": "قلب خمس دقايق وخلاص. بتحب الحار؟",
+   "bytes": 27648
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "zh-a2-day18-s20",
+   "zh": "我喜欢。可以再放一点儿糖吗？",
+   "pinyin": "Wǒ xǐhuān. Kěyǐ zài fàng yìdiǎnr táng ma?",
+   "ar": "أيوه. ممكن أحط شوية سكر كمان؟",
+   "bytes": 21504
+  },
+  {
+   "line": 21,
+   "file": "day18-line021.mp3",
+   "sentence_id": "zh-a2-day18-s21",
+   "zh": "可以。趁热吃吧！",
+   "pinyin": "Kěyǐ. Chènrè chī ba!",
+   "ar": "ممكن. كل وهو سخن!",
+   "bytes": 15552
+  },
+  {
+   "line": 22,
+   "file": "day18-line022.mp3",
+   "sentence_id": "zh-a2-day18-s22",
+   "zh": "太好吃了，谢谢你！",
+   "pinyin": "Tài hǎochī le, xièxie nǐ!",
+   "ar": "لذيذ أوي، شكراً ليكي!",
+   "bytes": 19584
+  }
+ ]
+}
