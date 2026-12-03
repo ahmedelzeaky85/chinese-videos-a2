@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 20,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "zh-a2-day20-s01",
+   "zh": "我家的灯坏了。",
+   "pinyin": "Wǒ jiā de dēnghuài le.",
+   "ar": "النور في بيتي باظ",
+   "bytes": 12672
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "zh-a2-day20-s02",
+   "zh": "厨房的水龙头漏水。",
+   "pinyin": "Chúfáng de shuǐlóngtóu lòushuǐ.",
+   "ar": "حنفية المطبخ بتسرّب",
+   "bytes": 19008
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "zh-a2-day20-s03",
+   "zh": "洗衣机不能用了。",
+   "pinyin": "Xǐyījī bùnéng yòng le.",
+   "ar": "الغسالة ما بتشتغلش",
+   "bytes": 18624
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "zh-a2-day20-s04",
+   "zh": "空调太吵了。",
+   "pinyin": "Kōngtiáo tài chǎo le.",
+   "ar": "التكييف صوته عالي",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "zh-a2-day20-s05",
+   "zh": "我打算叫人来修一下。",
+   "pinyin": "Wǒ dǎsuàn jiào rénlái xiū yíxià.",
+   "ar": "هطلب حد يصلحه",
+   "bytes": 15744
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "zh-a2-day20-s06",
+   "zh": "没有热水了。",
+   "pinyin": "Méiyǒu rèshuǐ le.",
+   "ar": "مفيش مية سخنة",
+   "bytes": 10944
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "zh-a2-day20-s07",
+   "zh": "网络断了。",
+   "pinyin": "Wǎngluò duàn le.",
+   "ar": "النت قطع",
+   "bytes": 10944
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "zh-a2-day20-s08",
+   "zh": "请问什么时候能来？",
+   "pinyin": "Qǐngwèn shénme shíhòu néng lái?",
+   "ar": "امتى ممكن تيجي؟",
+   "bytes": 16704
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "zh-a2-day20-s09",
+   "zh": "房东明天会来看看。",
+   "pinyin": "Fángdōng míngtiān huì lái kànkàn.",
+   "ar": "صاحب البيت هييجي بكرة يشوف",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "zh-a2-day20-s10",
+   "zh": "修好了，谢谢你！",
+   "pinyin": "Xiūhǎo le, xièxie nǐ!",
+   "ar": "اتصلح، شكراً ليك!",
+   "bytes": 14784
+  }
+ ]
+}

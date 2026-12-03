@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "zh-a2-day19-s01",
+   "zh": "我住在一个大城市。",
+   "pinyin": "Wǒ zhù zài yì ge dàchéngshì.",
+   "ar": "أنا ساكن في مدينة كبيرة",
+   "bytes": 17472
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "zh-a2-day19-s02",
+   "zh": "这里有很多高楼。",
+   "pinyin": "Zhèlǐ yǒu hěn duō gāolóu.",
+   "ar": "هنا عمارات عالية كتير",
+   "bytes": 17664
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "zh-a2-day19-s03",
+   "zh": "市中心有一个大公园。",
+   "pinyin": "Shìzhōngxīn yǒu yì ge dà gōngyuán.",
+   "ar": "في وسط البلد حديقة كبيرة",
+   "bytes": 21504
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "zh-a2-day19-s04",
+   "zh": "这座城市的人很多。",
+   "pinyin": "Zhèzuò chéngshì de rén hěn duō.",
+   "ar": "المدينة دي فيها ناس كتير",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "zh-a2-day19-s05",
+   "zh": "这里交通很方便。",
+   "pinyin": "Zhèlǐ jiāotōng hěn fāngbiàn.",
+   "ar": "المواصلات هنا سهلة",
+   "bytes": 15552
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "zh-a2-day19-s06",
+   "zh": "附近有一家电影院。",
+   "pinyin": "Fùjìn yǒu yì jiā diànyǐngyuàn.",
+   "ar": "قريب في سينما",
+   "bytes": 18048
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "zh-a2-day19-s07",
+   "zh": "这儿的空气不太好。",
+   "pinyin": "Zhèr de kōngqì bú tài hǎo.",
+   "ar": "الهوا هنا مش أحسن حاجة",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "zh-a2-day19-s08",
+   "zh": "我喜欢这里的老街。",
+   "pinyin": "Wǒ xǐhuān zhèlǐ de lǎojiē.",
+   "ar": "بحب الشوارع القديمة هنا",
+   "bytes": 15552
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "zh-a2-day19-s09",
+   "zh": "周末广场上有很多人。",
+   "pinyin": "Zhōumò guǎngchǎng shàng yǒu hěn duō rén.",
+   "ar": "في الويك إند الميدان بيبقى زحمة",
+   "bytes": 25152
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "zh-a2-day19-s10",
+   "zh": "你觉得这座城市怎么样？",
+   "pinyin": "Nǐ juéde zhèzuò chéngshì zěnmeyàng?",
+   "ar": "إيه رأيك في المدينة دي؟",
+   "bytes": 15744
+  }
+ ]
+}
