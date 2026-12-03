@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "zh-a2-day08-s01",
+   "zh": "我每天坐地铁上班。",
+   "pinyin": "Wǒ měitiān zuò dìtiě shàngbān.",
+   "ar": "باخد المترو كل يوم للشغل",
+   "bytes": 21312
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "zh-a2-day08-s02",
+   "zh": "公共汽车站在哪儿？",
+   "pinyin": "Gōnggòng qìchē zhàn zài nǎr?",
+   "ar": "فين موقف الأتوبيس؟",
+   "bytes": 15168
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "zh-a2-day08-s03",
+   "zh": "去机场坐几号线？",
+   "pinyin": "Qù jīchǎng zuò jǐhào xiàn?",
+   "ar": "أروح المطار بأنهي خط؟",
+   "bytes": 16704
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "zh-a2-day08-s04",
+   "zh": "坐出租车要多少钱？",
+   "pinyin": "Zuò chūzūchē yào duōshǎo qián?",
+   "ar": "التاكسي بكام؟",
+   "bytes": 21312
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "zh-a2-day08-s05",
+   "zh": "车票多少钱一张？",
+   "pinyin": "Chēpiào duōshǎo qián yì zhāng?",
+   "ar": "التذكرة بكام؟",
+   "bytes": 14784
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "zh-a2-day08-s06",
+   "zh": "下一班车几点开？",
+   "pinyin": "Xià yì bānchē jǐdiǎn kāi?",
+   "ar": "العربية الجاية بتتحرك امتى؟",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "zh-a2-day08-s07",
+   "zh": "我要在下一站下车。",
+   "pinyin": "Wǒ yào zài xià yí zhàn xiàchē.",
+   "ar": "هنزل في المحطة الجاية",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "zh-a2-day08-s08",
+   "zh": "今天路上堵车了。",
+   "pinyin": "Jīntiān lùshàng dǔchē le.",
+   "ar": "النهارده في زحمة في الطريق",
+   "bytes": 17664
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "zh-a2-day08-s09",
+   "zh": "我骑自行车去学校。",
+   "pinyin": "Wǒ qí zìxíngchē qù xuéxiào.",
+   "ar": "بروح المدرسة بالعجلة",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "zh-a2-day08-s10",
+   "zh": "飞机晚点了一个小时。",
+   "pinyin": "Fēijī wǎndiǎn le yì ge xiǎoshí.",
+   "ar": "الطيارة اتأخرت ساعة",
+   "bytes": 17664
+  }
+ ]
+}
