@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "zh-a2-day11-s01",
+   "zh": "我的手机比你的新。",
+   "pinyin": "Wǒ de shǒujī bǐ nǐ de xīn.",
+   "ar": "موبايلي أجدد من موبايلك",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "zh-a2-day11-s02",
+   "zh": "这个比那个贵。",
+   "pinyin": "Zhège bǐ nàge guì.",
+   "ar": "ده أغلى من ده",
+   "bytes": 13248
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "zh-a2-day11-s03",
+   "zh": "他比我高。",
+   "pinyin": "Tā bǐ wǒ gāo.",
+   "ar": "هو أطول مني",
+   "bytes": 9984
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "zh-a2-day11-s04",
+   "zh": "今天比昨天忙。",
+   "pinyin": "Jīntiān bǐ zuótiān máng.",
+   "ar": "النهارده مشغول أكتر من إمبارح",
+   "bytes": 18432
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "zh-a2-day11-s05",
+   "zh": "坐地铁比开车快。",
+   "pinyin": "Zuò dìtiě bǐ kāichē kuài.",
+   "ar": "المترو أسرع من العربية",
+   "bytes": 17664
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "zh-a2-day11-s06",
+   "zh": "这家店的东西最便宜。",
+   "pinyin": "Zhèjiā diàn de dōngxī zuì piányi.",
+   "ar": "المحل ده أرخص حاجة",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "zh-a2-day11-s07",
+   "zh": "我姐姐没有我高。",
+   "pinyin": "Wǒ jiějiě méiyǒu wǒ gāo.",
+   "ar": "أختي مش أطول مني",
+   "bytes": 13248
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "zh-a2-day11-s08",
+   "zh": "这两个一样大。",
+   "pinyin": "Zhè liǎng ge yíyàng dà.",
+   "ar": "الاتنين بنفس الحجم",
+   "bytes": 17088
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "zh-a2-day11-s09",
+   "zh": "你觉得哪个更好？",
+   "pinyin": "Nǐ juéde nǎge gèng hǎo?",
+   "ar": "شايف انهي أحسن؟",
+   "bytes": 14208
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "zh-a2-day11-s10",
+   "zh": "我觉得这个更好。",
+   "pinyin": "Wǒ juéde zhège gèng hǎo.",
+   "ar": "أنا شايف ده أحسن",
+   "bytes": 16704
+  }
+ ]
+}

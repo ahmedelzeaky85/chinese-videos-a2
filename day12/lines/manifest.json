@@ -1,0 +1,206 @@
+{
+ "level": "a2",
+ "day": 12,
+ "count": 22,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "zh-a2-day12-s01",
+   "zh": "你好，欧麦尔！请问，火车站在哪儿？",
+   "pinyin": "Nǐ hǎo, Ōumàiěr! Qǐngwèn, huǒchēzhàn zài nǎr?",
+   "ar": "أهلاً عمر! لو سمحت، محطة القطار فين؟",
+   "bytes": 29184
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "zh-a2-day12-s02",
+   "zh": "一直往前走，在第二个路口向左拐。",
+   "pinyin": "Yìzhí wǎngqiánzǒu, zài dì-èr ge lùkǒu xiàng zuǒ guǎi.",
+   "ar": "امشي على طول، وعند التقاطع التاني لف شمال",
+   "bytes": 29568
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "zh-a2-day12-s03",
+   "zh": "离这儿远吗？",
+   "pinyin": "Lí zhèr yuǎn ma?",
+   "ar": "بعيد من هنا؟",
+   "bytes": 11904
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "zh-a2-day12-s04",
+   "zh": "不远，走五分钟就到。",
+   "pinyin": "Bù yuǎn, zǒu wǔfēnzhōng jiù dào.",
+   "ar": "لا مش بعيد، خمس دقايق مشي",
+   "bytes": 17472
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "zh-a2-day12-s05",
+   "zh": "我每天坐地铁上班。你呢？",
+   "pinyin": "Wǒ měitiān zuò dìtiě shàngbān. Nǐ ne?",
+   "ar": "أنا باخد المترو كل يوم للشغل. وإنت؟",
+   "bytes": 21504
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "zh-a2-day12-s06",
+   "zh": "我骑自行车去学校。",
+   "pinyin": "Wǒ qí zìxíngchē qù xuéxiào.",
+   "ar": "بروح المدرسة بالعجلة",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "zh-a2-day12-s07",
+   "zh": "今天路上堵车了。",
+   "pinyin": "Jīntiān lùshàng dǔchē le.",
+   "ar": "النهارده في زحمة في الطريق",
+   "bytes": 16512
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "zh-a2-day12-s08",
+   "zh": "坐地铁比开车快。",
+   "pinyin": "Zuò dìtiě bǐ kāichē kuài.",
+   "ar": "المترو أسرع من العربية",
+   "bytes": 18432
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "zh-a2-day12-s09",
+   "zh": "我在网上订了一个房间。",
+   "pinyin": "Wǒ zài wǎngshàng dìng le yì ge fángjiān.",
+   "ar": "حجزت أوضة على النت",
+   "bytes": 17664
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "zh-a2-day12-s10",
+   "zh": "房间里有空调吗？",
+   "pinyin": "Fángjiān lǐ yǒu kōngtiáo ma?",
+   "ar": "في تكييف في الأوضة؟",
+   "bytes": 17664
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "zh-a2-day12-s11",
+   "zh": "有。早饭几点开始？",
+   "pinyin": "Yǒu. Zǎofàn jǐdiǎn kāishǐ?",
+   "ar": "أيوه. الفطار بيبدأ امتى؟",
+   "bytes": 21888
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "zh-a2-day12-s12",
+   "zh": "我想买一件外套。",
+   "pinyin": "Wǒ xiǎng mǎi yí jiàn wàitào.",
+   "ar": "عايز أشتري جاكت",
+   "bytes": 14592
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "zh-a2-day12-s13",
+   "zh": "我喜欢蓝色的。",
+   "pinyin": "Wǒ xǐhuān lánsè de.",
+   "ar": "بحب الأزرق",
+   "bytes": 13824
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "zh-a2-day12-s14",
+   "zh": "我可以试试吗？",
+   "pinyin": "Wǒ kěyǐ shìshì ma?",
+   "ar": "ممكن أجرب؟",
+   "bytes": 11712
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "zh-a2-day12-s15",
+   "zh": "试衣间在哪儿？",
+   "pinyin": "Shìyījiān zài nǎr?",
+   "ar": "فين غرفة القياس؟",
+   "bytes": 14784
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "zh-a2-day12-s16",
+   "zh": "这件外套太短了。有大一点儿的吗？",
+   "pinyin": "Zhèjiàn wàitào tài duǎn le. Yǒu dà yìdiǎnr de ma?",
+   "ar": "الجاكت ده قصير أوي. في مقاس أكبر؟",
+   "bytes": 27072
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "zh-a2-day12-s17",
+   "zh": "这个比那个贵。",
+   "pinyin": "Zhège bǐ nàge guì.",
+   "ar": "ده أغلى من ده",
+   "bytes": 17472
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "zh-a2-day12-s18",
+   "zh": "这家店的东西最便宜。",
+   "pinyin": "Zhèjiā diàn de dōngxī zuì piányi.",
+   "ar": "المحل ده أرخص حاجة",
+   "bytes": 17472
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "zh-a2-day12-s19",
+   "zh": "可以便宜一点儿吗？",
+   "pinyin": "Kěyǐ piányi yìdiǎnr ma?",
+   "ar": "ممكن أرخص شوية؟",
+   "bytes": 16704
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "zh-a2-day12-s20",
+   "zh": "你觉得哪个更好？",
+   "pinyin": "Nǐ juéde nǎge gèng hǎo?",
+   "ar": "شايف انهي أحسن؟",
+   "bytes": 14784
+  },
+  {
+   "line": 21,
+   "file": "day12-line021.mp3",
+   "sentence_id": "zh-a2-day12-s21",
+   "zh": "我觉得这个更好。",
+   "pinyin": "Wǒ juéde zhège gèng hǎo.",
+   "ar": "أنا شايف ده أحسن",
+   "bytes": 17088
+  },
+  {
+   "line": 22,
+   "file": "day12-line022.mp3",
+   "sentence_id": "zh-a2-day12-s22",
+   "zh": "好的，我买这件。",
+   "pinyin": "Hǎo de, wǒ mǎi zhèjiàn.",
+   "ar": "تمام، هاخد ده",
+   "bytes": 13824
+  }
+ ]
+}
