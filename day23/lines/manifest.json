@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "zh-a2-day23-s01",
+   "zh": "你应该多睡觉。",
+   "pinyin": "Nǐ yīnggāi duō shuìjiào.",
+   "ar": "المفروض تنام أكتر",
+   "bytes": 12672
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "zh-a2-day23-s02",
+   "zh": "你最好早点儿休息。",
+   "pinyin": "Nǐ zuìhǎo zǎodiǎnr xiūxī.",
+   "ar": "الأحسن ترتاح بدري",
+   "bytes": 16704
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "zh-a2-day23-s03",
+   "zh": "你不应该吃那么多。",
+   "pinyin": "Nǐ bù yīnggāi chī nàme duō.",
+   "ar": "ما ينفعش تاكل كده",
+   "bytes": 16704
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "zh-a2-day23-s04",
+   "zh": "我觉得你可以试试。",
+   "pinyin": "Wǒ juéde nǐ kěyǐ shìshì.",
+   "ar": "أنا شايف إنك تقدر تجرب",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "zh-a2-day23-s05",
+   "zh": "多喝水对身体好。",
+   "pinyin": "Duōhēshuǐ duì shēntǐ hǎo.",
+   "ar": "شرب مية كتير كويس للجسم",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "zh-a2-day23-s06",
+   "zh": "你要小心一点儿。",
+   "pinyin": "Nǐ yào xiǎoxīn yìdiǎnr.",
+   "ar": "خلي بالك شوية",
+   "bytes": 14592
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "zh-a2-day23-s07",
+   "zh": "别担心，没问题的。",
+   "pinyin": "Bié dānxīn, méi wèntí de.",
+   "ar": "ما تقلقش، مفيش مشكلة",
+   "bytes": 15744
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "zh-a2-day23-s08",
+   "zh": "你为什么不问老师呢？",
+   "pinyin": "Nǐ wèishénme bú wèn lǎoshī ne?",
+   "ar": "ليه ما تسألش المدرس؟",
+   "bytes": 15744
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "zh-a2-day23-s09",
+   "zh": "每天走路对你有好处。",
+   "pinyin": "Měitiān zǒulù duì nǐ yǒu hǎochù.",
+   "ar": "المشي كل يوم مفيد ليك",
+   "bytes": 18624
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "zh-a2-day23-s10",
+   "zh": "听我的，没错！",
+   "pinyin": "Tīng wǒ de, méicuò!",
+   "ar": "اسمع كلامي، مش هتغلط!",
+   "bytes": 14592
+  }
+ ]
+}
