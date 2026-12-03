@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "zh-a2-day02-s01",
+   "zh": "你周末做什么了？",
+   "pinyin": "Nǐ zhōumò zuò shénme le?",
+   "ar": "عملت إيه في الويك إند؟",
+   "bytes": 15168
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "zh-a2-day02-s02",
+   "zh": "星期六我去买东西了。",
+   "pinyin": "Xīngqīliù wǒ qù mǎi dōngxī le.",
+   "ar": "يوم السبت رحت أتسوق",
+   "bytes": 17472
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "zh-a2-day02-s03",
+   "zh": "星期天我在家休息。",
+   "pinyin": "Xīngqītiān wǒ zàijiā xiūxī.",
+   "ar": "يوم الأحد ارتحت في البيت",
+   "bytes": 16128
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "zh-a2-day02-s04",
+   "zh": "我去看我妈妈了。",
+   "pinyin": "Wǒ qù kàn wǒ māmā le.",
+   "ar": "رحت زرت أمي",
+   "bytes": 12864
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "zh-a2-day02-s05",
+   "zh": "我们一起吃了晚饭。",
+   "pinyin": "Wǒmen yìqǐ chī le wǎnfàn.",
+   "ar": "أكلنا العشا مع بعض",
+   "bytes": 15744
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "zh-a2-day02-s06",
+   "zh": "我看了一会儿书。",
+   "pinyin": "Wǒ kàn le yíhuìr shū.",
+   "ar": "قريت كتاب شوية",
+   "bytes": 12864
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "zh-a2-day02-s07",
+   "zh": "我没看电视。",
+   "pinyin": "Wǒ méi kàn diànshì.",
+   "ar": "ما شفتش التلفزيون",
+   "bytes": 11904
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "zh-a2-day02-s08",
+   "zh": "这个周末很愉快。",
+   "pinyin": "Zhège zhōumò hěn yúkuài.",
+   "ar": "الويك إند ده كان ممتع",
+   "bytes": 15744
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "zh-a2-day02-s09",
+   "zh": "明天我要去上学。",
+   "pinyin": "Míngtiān wǒ yào qù shàngxué.",
+   "ar": "بكرة هروح المدرسة",
+   "bytes": 16512
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "zh-a2-day02-s10",
+   "zh": "我很喜欢周末。",
+   "pinyin": "Wǒ hěn xǐhuān zhōumò.",
+   "ar": "بحب الويك إند أوي",
+   "bytes": 13824
+  }
+ ]
+}
