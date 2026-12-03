@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "zh-a2-day09-s01",
+   "zh": "我在网上订了一个房间。",
+   "pinyin": "Wǒ zài wǎngshàng dìng le yì ge fángjiān.",
+   "ar": "حجزت أوضة على النت",
+   "bytes": 19392
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "zh-a2-day09-s02",
+   "zh": "我要住三个晚上。",
+   "pinyin": "Wǒ yào zhù sān ge wǎnshàng.",
+   "ar": "هقعد تلات ليالي",
+   "bytes": 17088
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "zh-a2-day09-s03",
+   "zh": "有双人间吗？",
+   "pinyin": "Yǒu shuāngrénjiān ma?",
+   "ar": "في أوضة لشخصين؟",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "zh-a2-day09-s04",
+   "zh": "房间里有空调吗？",
+   "pinyin": "Fángjiān lǐ yǒu kōngtiáo ma?",
+   "ar": "في تكييف في الأوضة؟",
+   "bytes": 14784
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "zh-a2-day09-s05",
+   "zh": "早饭几点开始？",
+   "pinyin": "Zǎofàn jǐdiǎn kāishǐ?",
+   "ar": "الفطار بيبدأ امتى؟",
+   "bytes": 17088
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "zh-a2-day09-s06",
+   "zh": "无线网络的密码是什么？",
+   "pinyin": "Wúxiàn wǎngluò de mìmǎ shì shénme?",
+   "ar": "باسورد الواي فاي إيه؟",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "zh-a2-day09-s07",
+   "zh": "我的房间很吵。",
+   "pinyin": "Wǒ de fángjiān hěn chǎo.",
+   "ar": "أوضتي دوشة",
+   "bytes": 15168
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "zh-a2-day09-s08",
+   "zh": "可以换一个房间吗？",
+   "pinyin": "Kěyǐ huàn yì ge fángjiān ma?",
+   "ar": "ممكن أغير الأوضة؟",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "zh-a2-day09-s09",
+   "zh": "请明天早上七点叫醒我。",
+   "pinyin": "Qǐng míngtiān zǎoshàng qīdiǎn jiàoxǐng wǒ.",
+   "ar": "من فضلك صحيني بكرة الساعة سبعة",
+   "bytes": 20928
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "zh-a2-day09-s10",
+   "zh": "我想退房。",
+   "pinyin": "Wǒ xiǎng tuìfáng.",
+   "ar": "عايز أعمل تشيك أوت",
+   "bytes": 11328
+  }
+ ]
+}

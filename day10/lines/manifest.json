@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 10,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "zh-a2-day10-s01",
+   "zh": "我想买一件外套。",
+   "pinyin": "Wǒ xiǎng mǎi yí jiàn wàitào.",
+   "ar": "عايز أشتري جاكت",
+   "bytes": 14784
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "zh-a2-day10-s02",
+   "zh": "这件衬衫有大一点儿的吗？",
+   "pinyin": "Zhèjiàn chènshān yǒu dà yìdiǎnr de ma?",
+   "ar": "القميص ده في مقاس أكبر؟",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "zh-a2-day10-s03",
+   "zh": "我可以试试吗？",
+   "pinyin": "Wǒ kěyǐ shìshì ma?",
+   "ar": "ممكن أجرب؟",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "zh-a2-day10-s04",
+   "zh": "试衣间在哪儿？",
+   "pinyin": "Shìyījiān zài nǎr?",
+   "ar": "فين غرفة القياس؟",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "zh-a2-day10-s05",
+   "zh": "这条裤子太短了。",
+   "pinyin": "Zhè tiáo kùzi tài duǎn le.",
+   "ar": "البنطلون ده قصير أوي",
+   "bytes": 18624
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "zh-a2-day10-s06",
+   "zh": "我喜欢蓝色的。",
+   "pinyin": "Wǒ xǐhuān lánsè de.",
+   "ar": "بحب الأزرق",
+   "bytes": 12864
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "zh-a2-day10-s07",
+   "zh": "有别的颜色吗？",
+   "pinyin": "Yǒu bié de yánsè ma?",
+   "ar": "في ألوان تانية؟",
+   "bytes": 11904
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "zh-a2-day10-s08",
+   "zh": "这双鞋很舒服。",
+   "pinyin": "Zhèshuāngxié hěn shūfú.",
+   "ar": "الجزمة دي مريحة",
+   "bytes": 16704
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "zh-a2-day10-s09",
+   "zh": "可以便宜一点儿吗？",
+   "pinyin": "Kěyǐ piányi yìdiǎnr ma?",
+   "ar": "ممكن أرخص شوية؟",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "zh-a2-day10-s10",
+   "zh": "好的，我买这件。",
+   "pinyin": "Hǎo de, wǒ mǎi zhèjiàn.",
+   "ar": "تمام، هاخد ده",
+   "bytes": 14592
+  }
+ ]
+}
