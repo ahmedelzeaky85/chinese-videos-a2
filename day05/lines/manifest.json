@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "zh-a2-day05-s01",
+   "zh": "我不舒服。",
+   "pinyin": "Wǒ bù shūfú.",
+   "ar": "أنا مش كويس",
+   "bytes": 11328
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "zh-a2-day05-s02",
+   "zh": "我头疼，还有点儿发烧。",
+   "pinyin": "Wǒ tóuténg, hái yǒudiǎnr fāshāo.",
+   "ar": "عندي صداع وسخونية شوية",
+   "bytes": 20544
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "zh-a2-day05-s03",
+   "zh": "你哪儿不舒服？",
+   "pinyin": "Nǐ nǎr bù shūfú?",
+   "ar": "إيه اللي بيوجعك؟",
+   "bytes": 14208
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "zh-a2-day05-s04",
+   "zh": "我肚子疼了两天了。",
+   "pinyin": "Wǒ dǔziténg le liǎngtiān le.",
+   "ar": "بطني بتوجعني بقالها يومين",
+   "bytes": 20352
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "zh-a2-day05-s05",
+   "zh": "医生让我多喝水。",
+   "pinyin": "Yīshēng ràng wǒ duōhēshuǐ.",
+   "ar": "الدكتور قالي أشرب مية كتير",
+   "bytes": 16704
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "zh-a2-day05-s06",
+   "zh": "你要吃药。",
+   "pinyin": "Nǐ yào chīyào.",
+   "ar": "لازم تاخد دوا",
+   "bytes": 12288
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "zh-a2-day05-s07",
+   "zh": "这个药一天吃三次。",
+   "pinyin": "Zhège yào yì tiān chī sāncì.",
+   "ar": "الدوا ده تلات مرات في اليوم",
+   "bytes": 18624
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "zh-a2-day05-s08",
+   "zh": "我需要休息几天。",
+   "pinyin": "Wǒ xūyào xiūxī jǐtiān.",
+   "ar": "محتاج أرتاح كام يوم",
+   "bytes": 15168
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "zh-a2-day05-s09",
+   "zh": "你不要吃太多甜的。",
+   "pinyin": "Nǐ búyào chī tài duō tián de.",
+   "ar": "ما تاكلش حلويات كتير",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "zh-a2-day05-s10",
+   "zh": "谢谢医生，我好多了。",
+   "pinyin": "Xièxie yīshēng, wǒ hǎoduō le.",
+   "ar": "شكراً يا دكتور، أنا أحسن بكتير",
+   "bytes": 18624
+  }
+ ]
+}

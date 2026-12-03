@@ -1,0 +1,206 @@
+{
+ "level": "a2",
+ "day": 6,
+ "count": 22,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "zh-a2-day06-s01",
+   "zh": "你好，欧麦尔！你昨天做什么了？",
+   "pinyin": "Nǐ hǎo, Ōumàiěr! Nǐ zuótiān zuò shénme le?",
+   "ar": "أهلاً عمر! عملت إيه إمبارح؟",
+   "bytes": 24192
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "zh-a2-day06-s02",
+   "zh": "我昨天去上班了。昨天我很累。",
+   "pinyin": "Wǒ zuótiān qù shàngbān le. Zuótiān wǒ hěn lèi.",
+   "ar": "رحت الشغل إمبارح. كنت تعبان",
+   "bytes": 27648
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "zh-a2-day06-s03",
+   "zh": "你周末做什么了？",
+   "pinyin": "Nǐ zhōumò zuò shénme le?",
+   "ar": "عملت إيه في الويك إند؟",
+   "bytes": 15552
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "zh-a2-day06-s04",
+   "zh": "星期六我去买东西了。",
+   "pinyin": "Xīngqīliù wǒ qù mǎi dōngxī le.",
+   "ar": "يوم السبت رحت أتسوق",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "zh-a2-day06-s05",
+   "zh": "星期天呢？",
+   "pinyin": "Xīngqītiān ne?",
+   "ar": "والأحد؟",
+   "bytes": 10368
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "zh-a2-day06-s06",
+   "zh": "星期天我在家休息。我还去看我妈妈了。",
+   "pinyin": "Xīngqītiān wǒ zàijiā xiūxī. Wǒ hái qù kàn wǒ māmā le.",
+   "ar": "الأحد ارتحت في البيت. ورحت زرت أمي",
+   "bytes": 28224
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "zh-a2-day06-s07",
+   "zh": "你们一起吃了晚饭吗？",
+   "pinyin": "Nǐmen yìqǐ chī le wǎnfàn ma?",
+   "ar": "أكلتوا العشا مع بعض؟",
+   "bytes": 16512
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "zh-a2-day06-s08",
+   "zh": "是的，我们一起吃了晚饭。",
+   "pinyin": "Shì de, wǒmen yìqǐ chī le wǎnfàn.",
+   "ar": "أيوه، أكلنا العشا مع بعض",
+   "bytes": 18432
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "zh-a2-day06-s09",
+   "zh": "去年夏天你去度假了吗？",
+   "pinyin": "Qùnián xiàtiān nǐ qù dùjià le ma?",
+   "ar": "الصيف اللي فات سافرت إجازة؟",
+   "bytes": 20544
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "zh-a2-day06-s10",
+   "zh": "去了。我们住在海边的酒店。",
+   "pinyin": "Qù le. Wǒmen zhù zài hǎibiān de jiǔdiàn.",
+   "ar": "أيوه. قعدنا في فندق على البحر",
+   "bytes": 20352
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "zh-a2-day06-s11",
+   "zh": "你每天都游泳吗？",
+   "pinyin": "Nǐ měitiān dōu yóuyǒng ma?",
+   "ar": "كنت بتعوم كل يوم؟",
+   "bytes": 18432
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "zh-a2-day06-s12",
+   "zh": "对，我每天都游泳。我们拍了很多照片。",
+   "pinyin": "Duì, wǒ měitiān dōu yóuyǒng. Wǒmen pāi le hěn duō zhàopiān.",
+   "ar": "أيوه، كنت بعوم كل يوم. وصورنا صور كتير",
+   "bytes": 31104
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "zh-a2-day06-s13",
+   "zh": "那里的东西好吃吗？",
+   "pinyin": "Nàlǐ de dōngxī hǎochī ma?",
+   "ar": "الأكل هناك كان لذيذ؟",
+   "bytes": 17664
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "zh-a2-day06-s14",
+   "zh": "那里的东西很好吃。我们玩得很开心。",
+   "pinyin": "Nàlǐ de dōngxī hěn hǎochī. Wǒmen wánde hěn kāixīn.",
+   "ar": "الأكل كان لذيذ. واستمتعنا أوي",
+   "bytes": 28032
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "zh-a2-day06-s15",
+   "zh": "今天天气怎么样？",
+   "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+   "ar": "الجو عامل إزاي النهارده؟",
+   "bytes": 14208
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "zh-a2-day06-s16",
+   "zh": "今天很热，有三十五度。",
+   "pinyin": "Jīntiān hěn rè, yǒu sānshíwǔ dù.",
+   "ar": "النهارده حر أوي، خمسة وتلاتين درجة",
+   "bytes": 21888
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "zh-a2-day06-s17",
+   "zh": "明天会下雨。出门要带伞。",
+   "pinyin": "Míngtiān huì xiàyǔ. Chūmén yào dài sǎn.",
+   "ar": "بكرة هتمطر. لازم تاخد شمسية لما تخرج",
+   "bytes": 23424
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "zh-a2-day06-s18",
+   "zh": "今天比昨天凉快。",
+   "pinyin": "Jīntiān bǐ zuótiān liángkuài.",
+   "ar": "النهارده ألطف من إمبارح",
+   "bytes": 14592
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "zh-a2-day06-s19",
+   "zh": "你不舒服吗？",
+   "pinyin": "Nǐ bù shūfú ma?",
+   "ar": "إنت مش كويس؟",
+   "bytes": 11904
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "zh-a2-day06-s20",
+   "zh": "我头疼，还有点儿发烧。",
+   "pinyin": "Wǒ tóuténg, hái yǒudiǎnr fāshāo.",
+   "ar": "عندي صداع وسخونية شوية",
+   "bytes": 23808
+  },
+  {
+   "line": 21,
+   "file": "day06-line021.mp3",
+   "sentence_id": "zh-a2-day06-s21",
+   "zh": "你要吃药，还要多喝水。",
+   "pinyin": "Nǐ yào chīyào, hái yào duōhēshuǐ.",
+   "ar": "لازم تاخد دوا وتشرب مية كتير",
+   "bytes": 23808
+  },
+  {
+   "line": 22,
+   "file": "day06-line022.mp3",
+   "sentence_id": "zh-a2-day06-s22",
+   "zh": "谢谢你，莎拉，我好多了。",
+   "pinyin": "Xièxie nǐ, Shālā, wǒ hǎoduō le.",
+   "ar": "شكراً يا سارة، أنا أحسن بكتير",
+   "bytes": 20928
+  }
+ ]
+}
