@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "zh-a2-day13-s01",
+   "zh": "明年我打算学开车。",
+   "pinyin": "Míngnián wǒ dǎsuàn xué kāichē.",
+   "ar": "السنة الجاية ناوي أتعلم سواقة",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "zh-a2-day13-s02",
+   "zh": "下个月我要去北京。",
+   "pinyin": "Xià ge yuè wǒ yào qù Běijīng.",
+   "ar": "الشهر الجاي هسافر بكين",
+   "bytes": 19008
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "zh-a2-day13-s03",
+   "zh": "你毕业以后想做什么？",
+   "pinyin": "Nǐ bìyè yǐhòu xiǎng zuò shénme?",
+   "ar": "عايز تعمل إيه بعد التخرج؟",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "zh-a2-day13-s04",
+   "zh": "我想当医生。",
+   "pinyin": "Wǒ xiǎng dāng yīshēng.",
+   "ar": "عايز أبقى دكتور",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "zh-a2-day13-s05",
+   "zh": "我们准备买一套新房子。",
+   "pinyin": "Wǒmen zhǔnbèi mǎi yí tào xīnfángzi.",
+   "ar": "بنجهز نشتري شقة جديدة",
+   "bytes": 16512
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "zh-a2-day13-s06",
+   "zh": "下周我会给你打电话。",
+   "pinyin": "Xiàzhōu wǒ huì gěi nǐ dǎ diànhuà.",
+   "ar": "الأسبوع الجاي هتصل بيك",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "zh-a2-day13-s07",
+   "zh": "我打算周末去爬山。",
+   "pinyin": "Wǒ dǎsuàn zhōumò qù páshān.",
+   "ar": "ناوي أطلع جبل في الويك إند",
+   "bytes": 18048
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "zh-a2-day13-s08",
+   "zh": "明天可能会下雨。",
+   "pinyin": "Míngtiān kěnéng huì xiàyǔ.",
+   "ar": "ممكن تمطر بكرة",
+   "bytes": 20544
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "zh-a2-day13-s09",
+   "zh": "我要努力学习中文。",
+   "pinyin": "Wǒ yào nǔlì xuéxí Zhōngwén.",
+   "ar": "هذاكر صيني بجد",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "zh-a2-day13-s10",
+   "zh": "我希望明年能去中国。",
+   "pinyin": "Wǒ xīwàng míngnián néng qù Zhōngguó.",
+   "ar": "أتمنى أروح الصين السنة الجاية",
+   "bytes": 18624
+  }
+ ]
+}
