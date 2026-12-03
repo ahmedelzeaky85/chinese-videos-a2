@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "zh-a2-day15-s01",
+   "zh": "你做什么工作？",
+   "pinyin": "Nǐ zuò shénme gōngzuò?",
+   "ar": "بتشتغل إيه؟",
+   "bytes": 17664
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "zh-a2-day15-s02",
+   "zh": "我在一家公司工作。",
+   "pinyin": "Wǒ zài yì jiā gōngsī gōngzuò.",
+   "ar": "بشتغل في شركة",
+   "bytes": 17088
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "zh-a2-day15-s03",
+   "zh": "我是工程师。",
+   "pinyin": "Wǒ shì gōngchéngshī.",
+   "ar": "أنا مهندس",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "zh-a2-day15-s04",
+   "zh": "我每天八点上班。",
+   "pinyin": "Wǒ měitiān bādiǎn shàngbān.",
+   "ar": "بروح الشغل الساعة تمانية",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "zh-a2-day15-s05",
+   "zh": "下午五点下班。",
+   "pinyin": "Xiàwǔ wǔdiǎn xiàbān.",
+   "ar": "بخلص الساعة خمسة",
+   "bytes": 15552
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "zh-a2-day15-s06",
+   "zh": "今天我有一个重要的会议。",
+   "pinyin": "Jīntiān wǒ yǒu yì ge zhòngyào de huìyì.",
+   "ar": "عندي النهارده اجتماع مهم",
+   "bytes": 20352
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "zh-a2-day15-s07",
+   "zh": "我的老板很好。",
+   "pinyin": "Wǒ de lǎobǎn hěn hǎo.",
+   "ar": "مديري كويس جداً",
+   "bytes": 14592
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "zh-a2-day15-s08",
+   "zh": "最近工作很忙。",
+   "pinyin": "Zuìjìn gōngzuò hěn máng.",
+   "ar": "الشغل زحمة الفترة دي",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "zh-a2-day15-s09",
+   "zh": "我想换一个新工作。",
+   "pinyin": "Wǒ xiǎng huàn yì ge xīn gōngzuò.",
+   "ar": "عايز أغير شغلي",
+   "bytes": 15552
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "zh-a2-day15-s10",
+   "zh": "我下个星期请假。",
+   "pinyin": "Wǒ xià ge xīngqī qǐngjià.",
+   "ar": "هاخد إجازة الأسبوع الجاي",
+   "bytes": 14592
+  }
+ ]
+}

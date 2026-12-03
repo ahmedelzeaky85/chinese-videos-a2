@@ -1,0 +1,98 @@
+{
+ "level": "a2",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "zh-a2-day16-s01",
+   "zh": "喂，你好！",
+   "pinyin": "Wèi, nǐ hǎo!",
+   "ar": "ألو، مرحباً",
+   "bytes": 10368
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "zh-a2-day16-s02",
+   "zh": "请问王先生在吗？",
+   "pinyin": "Qǐngwèn Wáng xiānsheng zài ma?",
+   "ar": "لو سمحت، الأستاذ وانج موجود؟",
+   "bytes": 15744
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "zh-a2-day16-s03",
+   "zh": "他现在不在。",
+   "pinyin": "Tā xiànzài bú zài.",
+   "ar": "هو مش موجود دلوقتي",
+   "bytes": 11904
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "zh-a2-day16-s04",
+   "zh": "你可以留个口信吗？",
+   "pinyin": "Nǐ kěyǐ liú ge kǒuxìn ma?",
+   "ar": "ممكن تسيب رسالة؟",
+   "bytes": 16128
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "zh-a2-day16-s05",
+   "zh": "请再说一遍。",
+   "pinyin": "Qǐng zàishuō yí biàn.",
+   "ar": "من فضلك قول تاني",
+   "bytes": 12288
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "zh-a2-day16-s06",
+   "zh": "请说慢一点儿。",
+   "pinyin": "Qǐng shuō màn yìdiǎnr.",
+   "ar": "من فضلك اتكلم أبطأ",
+   "bytes": 19584
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "zh-a2-day16-s07",
+   "zh": "我听不清楚。",
+   "pinyin": "Wǒ tīng bù qīngchǔ.",
+   "ar": "مش سامع كويس",
+   "bytes": 12864
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "zh-a2-day16-s08",
+   "zh": "我的手机没电了。",
+   "pinyin": "Wǒ de shǒujī méidiàn le.",
+   "ar": "موبايلي فصل شحن",
+   "bytes": 14592
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "zh-a2-day16-s09",
+   "zh": "我晚一点儿给你回电话。",
+   "pinyin": "Wǒ wǎn yìdiǎnr gěi nǐ huí diànhuà.",
+   "ar": "هرجعلك بعدين",
+   "bytes": 16128
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "zh-a2-day16-s10",
+   "zh": "我给你发短信吧。",
+   "pinyin": "Wǒ gěi nǐ fāduǎnxìn ba.",
+   "ar": "هبعتلك رسالة",
+   "bytes": 13824
+  }
+ ]
+}
